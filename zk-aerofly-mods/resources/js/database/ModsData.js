@@ -3,8 +3,155 @@ const databaseImagesPath = "./resources/js/database/images/";
 function ModsData() {
     return [
         {
+            id: 1224260, // CHANGE THIS NUMBER
+            title: "A330-300 Mod (Camera, Shake, Sounds) | Android Only",
+            author: "ZK Aviation",
+            datePublished: "December 24, 2026",
+            lastUpdated: "December 24, 2026",
+            tags: ["a330-300", "Camera", "Shake", "Sounds", "Engines", "Airbus"],
+            articleImage: "a330_300_landing_cover.jpg",
+            content: [
+                {
+                    type: "subheader",
+                    value: "Airbus A330-300 Features"
+                },
+                {
+                    type: "ul",
+                    list: [
+                        "Modified cockpit and passenger views",
+                        "Camera movements on turns and touchdown",
+                        "Cabin + Cockpit shake and touchdown sounds",
+                        "Enhanced thrust and reverse rumble sounds",
+                        "High pitch wheel sounds at high speeds"
+                    ]
+                },
+                {
+                    type: "image-list",
+                    srcList: [
+                        "a330_cabin_view_1.jpg",
+                        "a330_cabin_view_2.jpg",
+                        "a330_cabin_view_3.jpg"
+                    ]
+                },
+                {
+                    type: "subheader",
+                    value: "Sound Clips"
+                },
+                {
+                    type: "youtube-embed",
+                    src: "https://www.youtube.com/embed/YP8an-eXXiY?si=Sit8nvoMvQU9aDjR"
+                },
+                {
+                    type: "youtube-embed",
+                    src: "https://www.youtube.com/embed/e9Pu2uFvz70?si=YNNVqQQfWQBvsPfr"
+                },
+                {
+                    type: "download-links",
+                    downloadsList: [
+                        {
+                            name: `ZK_a330_300_mod_v1.0.0.tme`,
+                            src: "https://drive.google.com/file/d/1sqR9B7HMTDY7sXS2DDo5P9EsQgsLChC3/view?usp=sharing"
+                        },
+                        
+                    ]
+                }
+            ]
+        },
+        {
+            id: 1225251,
+            title: "B737 Family Mod (Sounds, Shake, & More) | Android Only",
+            author: "ZK Aviation",
+            datePublished: "December 25, 2025",
+            lastUpdated: "December 24, 2026",
+            tags: ["b737-500", "b737-800", "b737-900", "b737 Max-9", "Sounds", "Camera", "Shake", "EFB", "Wingtips", "Livery", "Boeing"],
+            articleImage: "b737max9_ryanvulk_front_sounds_2.png",
+            content: [
+                {
+                    type: "subheader",
+                    value: "General Boeing 737 Features"
+                },
+                {
+                    type: "ul",
+                    list: [
+                        "Modified cockpit and cabin views",
+                        "Jumpseat view brought towards the front for a better view",
+                        "Camera movements on turns and touchdown",
+                        "Cabin + Cockpit shake and touchdown sounds added",
+                        "Engine thrust and reverse rumble sounds enhanced"
+                    ]
+                },
+                {
+                    type: "subheader",
+                    value: "Boeing 737 New Gen features"
+                },
+                {
+                    type: "ul",
+                    list: [
+                        "Scimitar and Blended (regular) wingtips options added to some 737-800 and -900 liveries",
+                        `EFBs added for the pilot and copilot <span class="italic">(<span style="color: red;">Not functional</span>, model downloaded from <a class="extlink" href="https://sketchfab.com/3d-models/tablet-samsung-tab-a8-low-poly-025a44323269426da905c64c4ba2b335" target="#blank">this page</a>)</span>`,
+                        `Max-9 Ryanair livery for OpenGL & Vulkan <span class="italic">(Created by <a class="extlink" target="_blank" href="https://www.aerofly.com/community/index.php?user/67532-yolo/">YOLO._</a> from the Aerofly FS Forum)</span>`,
+                        // former tablet: https://sketchfab.com/3d-models/tablet-pc-forktab-45d08742d2a44f088c7a5742c879fe15
+                    ]
+                },
+                {
+                    type: "image-list",
+                    srcList: [
+                        "b737_s_tablet_1.jpg",
+                        "b737_s_tablet_2.jpg",
+                        "b737max9_ryanvulk_front_sounds_1.png",
+                        "b737max9_ryanvulk_front_sounds_2.png",
+                        "b738_sound_front_wingtips_jumpseat.png",
+                        "b738_sound_front_wingtips_fiji_1.png",
+                        "b738_sound_front_wingtips_fiji_2.png",
+                        "b738_sound_front_wingtips_delta_1.png",
+                        "b738_sound_front_wingtips_delta_2.png"
+                    ]
+                },
+                {
+                    type: "subheader",
+                    value: "Boeing 737-500 Features"
+                },
+                {
+                    type: "ul",
+                    list: [
+                        "Passenger views placed inside the cabin (see images below)",
+                    ]
+                },
+                {
+                    type: "image-list",
+                    srcList: [
+                        "b737_500_cockpit.png",
+                        "b737_500_cabin_1.png",
+                        "b737_500_cabin_2.png",
+                        "b737_500_cabin_3.png",
+                    ]
+                },
+                {
+                    type: "subheader",
+                    value: "Sound Clips"
+                },
+                {
+                    type: "youtube-embed",
+                    src: "https://www.youtube.com/embed/CLfkYaz5rto?si=HuzI8Q6_ucaDeYix"
+                },
+                {
+                    type: "youtube-embed",
+                    src: "https://www.youtube.com/embed/yLkogQMdCTw?si=ex--uWG-lv3XNaot"
+                },
+                {
+                    type: "download-links",
+                    downloadsList: [
+                        {
+                            name: "ZK_b737family_mod_v1.3.0.tme",
+                            src: "https://drive.google.com/file/d/1hg3olaNiCpNvCR82q7mERnphGExcC92C/view?usp=sharing"
+                        },
+                    ]
+                }
+            ]
+        },
+        {
             id: 1229251,
-            title: "B747-400 (Livery, Shake, Sounds, Front) | Android Only",
+            title: "B747-400 Mod (Livery, Shake, Sounds, Front) | Android Only",
             author: "ZK Aviation",
             datePublished: "December 29, 2025",
             lastUpdated: "September 13, 2026",
@@ -21,8 +168,8 @@ function ModsData() {
                         "Modified cockpit and passenger views",
                         "Jumpseat camera moved to the front for a better view",
                         "Camera movements on turns and touchdown",
-                        "Cabin + Cockpit shake and touchdown sounds added",
-                        "Realistic engine sounds & rumble",
+                        "Cabin + Cockpit shake and touchdown sounds",
+                        `Realistic engine sounds & rumble | Sources: [<a class="extlink" target="#blank" href="https://youtu.be/mYyt_BD7Lt4?si=mNMjRAQZNf8s4QTX">#1</a>, <a class="extlink" target="#blank" href="https://youtu.be/l_oHN1eQg44?si=BpKdPCmFRxE5pvNH">#2</a>, <a class="extlink" target="#blank "href="https://youtu.be/ViRXk11AWqc?si=MHCCchyEtnpYLKRk">#3</a>]`,
                         `Includes old mobile Lufthansa livery <span class="bold">(Works for OpenGL & Vulkan)</span>`
                     ]
                 },
@@ -115,98 +262,6 @@ function ModsData() {
             ]
         },
         {
-            id: 1225251,
-            title: "B737 Family Mod (Sounds, Shake, & More) | Android Only",
-            author: "ZK Aviation",
-            datePublished: "December 25, 2025",
-            lastUpdated: "September 13, 2026",
-            tags: ["b737-500", "b737-800", "b737-900", "b737 Max-9", "Sounds", "Camera", "Shake", "EFB", "Wingtips", "Livery", "Boeing"],
-            articleImage: "b737max9_ryanvulk_front_sounds_2.png",
-            content: [
-                {
-                    type: "subheader",
-                    value: "General Boeing 737 Features"
-                },
-                {
-                    type: "ul",
-                    list: [
-                        "Modified cockpit and cabin views",
-                        "Jumpseat view brought towards the front for a better view",
-                        "Camera movements on turns and touchdown",
-                        "Cabin + Cockpit shake and touchdown sounds added",
-                        "Engine thrust and reverse rumble sounds enhanced"
-                    ]
-                },
-                {
-                    type: "subheader",
-                    value: "Boeing 737 New Gen features"
-                },
-                {
-                    type: "ul",
-                    list: [
-                        "Scimitar and Blended (regular) wingtips options added to some 737-800 and -900 liveries",
-                        `EFBs added for the pilot and copilot <span class="italic">(<span style="color: red;">Not functional</span>, model downloaded from <a class="extlink" href="https://sketchfab.com/3d-models/tablet-samsung-tab-a8-low-poly-025a44323269426da905c64c4ba2b335" target="#blank">this page</a>)</span>`,
-                        `Max-9 Ryanair livery for OpenGL & Vulkan <span class="italic">(Created by <a class="extlink" target="_blank" href="https://www.aerofly.com/community/index.php?user/67532-yolo/">YOLO._</a> from the Aerofly FS Forum)</span>`,
-                        // former tablet: https://sketchfab.com/3d-models/tablet-pc-forktab-45d08742d2a44f088c7a5742c879fe15
-                    ]
-                },
-                {
-                    type: "image-list",
-                    srcList: [
-                        "b737_s_tablet_1.jpg",
-                        "b737_s_tablet_2.jpg",
-                        "b737max9_ryanvulk_front_sounds_1.png",
-                        "b737max9_ryanvulk_front_sounds_2.png",
-                        "b738_sound_front_wingtips_jumpseat.png",
-                        "b738_sound_front_wingtips_fiji_1.png",
-                        "b738_sound_front_wingtips_fiji_2.png",
-                        "b738_sound_front_wingtips_delta_1.png",
-                        "b738_sound_front_wingtips_delta_2.png"
-                    ]
-                },
-                {
-                    type: "subheader",
-                    value: "Boeing 737-500 Features"
-                },
-                {
-                    type: "ul",
-                    list: [
-                        "Passenger views placed inside the cabin (see images below)",
-                    ]
-                },
-                {
-                    type: "image-list",
-                    srcList: [
-                        "b737_500_cockpit.png",
-                        "b737_500_cabin_1.png",
-                        "b737_500_cabin_2.png",
-                        "b737_500_cabin_3.png",
-                    ]
-                },
-                {
-                    type: "subheader",
-                    value: "Sound Clips"
-                },
-                {
-                    type: "youtube-embed",
-                    src: "https://www.youtube.com/embed/CLfkYaz5rto?si=HuzI8Q6_ucaDeYix"
-                },
-                {
-                    type: "youtube-embed",
-                    src: "https://www.youtube.com/embed/yLkogQMdCTw?si=ex--uWG-lv3XNaot"
-                },
-                {
-                    type: "download-links",
-                    downloadsList: [
-                        {
-                            name: "ZK_b737family_mod_v1.3.0.tme",
-                            src: "https://drive.google.com/file/d/1hg3olaNiCpNvCR82q7mERnphGExcC92C/view?usp=sharing"
-                        },
-                    ]
-                }
-            ]
-        },
-        {
             id: 1225250,
             title: "A380 Mod (OldEmir, Shake, Sounds, Front) | Android Only",
             author: "ZK Aviation",
@@ -225,7 +280,7 @@ function ModsData() {
                         "Modified cockpit and passenger views",
                         "Jumpseat camera moved to the front for a better view (Img Above)",
                         "Camera movements on turns and touchdown",
-                        `Realistic engine and rumble sounds (internal & external) | <a href="https://youtu.be/4f7B09BU0Pw?si=OzYFCLXgQRLVeqTh" class="extlink" target="#blank">Source 1</a>, <a href="https://www.youtube.com/watch?v=lRe-l6Zgk4w&t=126s" class="extlink" target="#blank">Source 2</a>`,
+                        `Realistic engine and rumble sounds (internal & external) | Sources: [<a href="https://youtu.be/4f7B09BU0Pw?si=OzYFCLXgQRLVeqTh" class="extlink" target="#blank">#1</a>, <a href="https://www.youtube.com/watch?v=lRe-l6Zgk4w&t=126s" class="extlink" target="#blank">#2</a>]`,
                         "Cabin + Cockpit shake and touchdown sounds added",
                         "Flaps sound altered to sound closer to the real one",
                         "Wind sound changed for better quality and quietness",

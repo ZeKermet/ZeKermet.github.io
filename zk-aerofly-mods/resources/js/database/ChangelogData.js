@@ -2,6 +2,39 @@
 function ChangelogData() {
     return [
         {
+            modID: 1224260,
+            updateSummary: "Airbus A330-300 Mod v1.0.0 | New Release",
+            updateDate: "December 24, 2026",
+            content: [
+                {
+                    type: "subheader",
+                    value: "Details:"
+                },
+                {
+                    type: "paragraph",
+                    value: "New Airbus A330-300 mod has been published"
+                },
+            ]
+        },
+        {
+            modID: 1225251,
+            updateSummary: "Boeing 737 Family Mod v1.3.1 | Ryanair Fix",
+            updateDate: "December 24, 2026",
+            content: [
+                {
+                    type: "subheader",
+                    value: "Details:"
+                },
+                {
+                    type: "ul",
+                    list: [
+                        "Fixed Ryanair livery",
+                        "Slight tweak to engine rumble sound"
+                    ]
+                },
+            ]
+        },
+        {
             modID: 1229251,
             updateSummary: "Boeing 747-400 Mod v1.3.0 | Engine Sounds",
             updateDate: "September 13, 2026",
