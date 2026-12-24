@@ -45,8 +45,8 @@ article.mod-article a.extlink {
     padding: 6px 8px;
     border-radius: 4px;
 }
-#article-top #article-tags .mod-tags p {
-    font-size: var(--font-size-p-small);
+#article-top #article-tags .tag p {
+    font-size: var(--font-size-p);
     color: var(--neutral-gray-dark);
 }
 

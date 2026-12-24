@@ -141,9 +141,9 @@ function buildYouTubeEmbed(link) {
 function buildDownloadsList(list) {
     if (list.length === 0) return "";
 
-    let elemStr = `<div class="downloads-list">`;
+    let elemListStr = ``;
     for (const item of list) {
-        elemStr += `
+        elemListStr += `
             <div class="download-item">
                 <p class="bold wrap">${item.name}</p>
                 <a href="${item.src}" target="_blank" rel="noopener noreferrer"><button class="button drive-download-btn">
@@ -157,9 +157,12 @@ function buildDownloadsList(list) {
     }
 
     return buildSubheader("Download Links") 
-    + elemStr 
-    + buildParagraph(`Files go to this directory: <span class="italic bold wrap">"device/Android/Data/com.aerofly.aeroflyfsg1/files/"</span>. A detailed download tutorial can be found <a class="extlink" href="./article.html?articleid=90215260">here</a>.`)
-    + buildParagraph(`<span class="italic">Note: If you have any other mods for this/these aircraft (including my previous ones), it's recommended to take them out of the aerofly folder if you want to use</span>`);
+        + `<div class="downloads-list">`
+        + elemListStr 
+        + buildParagraph(`Files go to this directory: <span class="italic bold wrap">"device/Android/Data/com.aerofly.aeroflyfsg1/files/"</span>. A detailed download tutorial can be found <a class="extlink" href="./article.html?articleid=90215260">here</a>.`)
+        + buildParagraph(`<span class="italic">Note: If you have any other mods for this/these aircraft (including my previous ones), it's recommended to take them out of the aerofly folder if you want to use</span>`)
+        + `</div>`
+    ;
 }
 
 
@@ -167,6 +170,7 @@ function buildDownloadsList(list) {
 
 document.addEventListener('click', (e) => {
     const elem = e.target;
+    
 
     // ====== If an image list's scroll buttons is clicked on ======
     if (elem.classList.contains('img-scroll')) {
